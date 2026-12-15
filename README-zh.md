@@ -14,6 +14,7 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 - 四種造型風格：`Vanilla`、`Claw`、`Wiggle`、`Zigzag`
 - 三個可變軸：字重（`wght`）、字寬（`wdth`）、傾斜（`slnt`）
 - 收錄 65,535 個字形，其中超過 65,000 個由骨架生成
+- 繼承 Noto Sans CJK 的地區字形（`locl`）：JP（預設）/ KR / SC / TC / HK
 - 以幾何方法建構的等線字形
 - 提供 OTF（CFF2）與 TTF（glyf/gvar）格式
 - 採用 SIL Open Font License 1.1 授權
@@ -34,6 +35,12 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 
 預覽字體效果可參考[字體樣本（PDF，2.2 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSans-Specimen.pdf)。
 
+| 版本 | 字元數 | 字形數 | 可變軸 | 檔案大小 |
+| --- | ---: | ---: | :---: | ---: |
+| 完整版 | 44,810 | 65,535 | 3 | 446–872 MB |
+| 輕量版 | 44,810 | 65,535 | 1–2 | 99–482 MB |
+| 精簡版 | 14,889 | 26,156 | 3 | 170–338 MB |
+
 ### 完整版
 
 完整版包含字重、字寬與傾斜三個可變軸。
@@ -41,22 +48,6 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 | Vanilla | Claw | Wiggle | Zigzag |
 | :---: | :---: | :---: | :---: |
 | [OTF（489 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanilla-VariableFont_wght-wdth-slnt.otf)<br>[TTF（446 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanilla-VariableFont_wght-wdth-slnt.ttf) | [OTF（850 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClaw-VariableFont_wght-wdth-slnt.otf)<br>[TTF（851 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClaw-VariableFont_wght-wdth-slnt.ttf) | [OTF（610 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggle-VariableFont_wght-wdth-slnt.otf)<br>[TTF（568 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggle-VariableFont_wght-wdth-slnt.ttf) | [OTF（872 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzag-VariableFont_wght-wdth-slnt.otf)<br>[TTF（817 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzag-VariableFont_wght-wdth-slnt.ttf) |
-
-### 精簡版
-
-精簡版保留三個可變軸與完整的 OpenType 排版功能，但收字範圍較小，檔案約為完整版的 40%。`fontFamily` 名稱以 `Compact` 結尾（如 `Skel Sans Vanilla Compact`），可與完整版同時安裝而不會衝突。
-
-收錄 14,889 個字元：
-
-- 9,267 個 CJK 表意文字：[jf7000](https://justfont.com/jf7000) 與 JIS X 0208 第一、第二水準漢字的聯集
-- [Adobe-KR-9](https://github.com/adobe-type-tools/Adobe-KR) Supplement 0 的 2,780 個諺文音節，以及相容與半形諺文字母
-- 完整版中其餘所有非表意文字、非諺文的字元，包括假名、注音、拉丁字母、標點與符號
-
-與完整版相同，精簡版預設採用日文字形；收錄範圍內的字元仍可透過語言別字形（`locl`）切換。上述範圍以外的罕用表意文字，以及古韓文字母組字（`ljmo`、`tjmo`），僅收錄於完整版。
-
-| Vanilla | Claw | Wiggle | Zigzag |
-| :---: | :---: | :---: | :---: |
-| [OTF（186 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（170 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（234 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（219 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（338 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（316 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.ttf) |
 
 ### 輕量版
 
@@ -70,6 +61,22 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 | W | [OTF（108 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaW-VariableFont_wght.otf)<br>[TTF（101 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaW-VariableFont_wght.ttf) | [OTF（188 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawW-VariableFont_wght.otf)<br>[TTF（173 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawW-VariableFont_wght.ttf) | [OTF（136 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleW-VariableFont_wght.otf)<br>[TTF（121 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleW-VariableFont_wght.ttf) | [OTF（187 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagW-VariableFont_wght.otf)<br>[TTF（164 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagW-VariableFont_wght.ttf) |
 | D | [OTF（135 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaD-VariableFont_wdth.otf)<br>[TTF（150 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaD-VariableFont_wdth.ttf) | [OTF（255 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawD-VariableFont_wdth.otf)<br>[TTF（258 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawD-VariableFont_wdth.ttf) | [OTF（179 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleD-VariableFont_wdth.otf)<br>[TTF（186 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleD-VariableFont_wdth.ttf) | [OTF（261 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagD-VariableFont_wdth.otf)<br>[TTF（255 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagD-VariableFont_wdth.ttf) |
 | S | [OTF（105 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaS-VariableFont_slnt.otf)<br>[TTF（99 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaS-VariableFont_slnt.ttf) | [OTF（192 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawS-VariableFont_slnt.otf)<br>[TTF（170 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawS-VariableFont_slnt.ttf) | [OTF（133 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleS-VariableFont_slnt.otf)<br>[TTF（119 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleS-VariableFont_slnt.ttf) | [OTF（187 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagS-VariableFont_slnt.otf)<br>[TTF（162 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagS-VariableFont_slnt.ttf) |
+
+### 精簡版
+
+精簡版保留三個可變軸，但收字範圍較小，檔案約為完整版的 40%。`fontFamily` 名稱以 `Compact` 結尾（如 `Skel Sans Vanilla Compact`），可與完整版同時安裝而不會衝突。
+
+收錄 14,889 個字元：
+
+- 9,267 個 CJK 表意文字：[jf7000](https://justfont.com/jf7000) 與 JIS X 0208 第一、第二水準漢字的聯集
+- [Adobe-KR-9](https://github.com/adobe-type-tools/Adobe-KR) Supplement 0 的 2,780 個諺文音節，以及相容與半形諺文字母
+- 完整版中其餘所有非表意文字、非諺文的字元，包括假名、注音、拉丁字母、標點與符號
+
+上述範圍以外的罕用表意文字，以及古韓文字母組字，僅收錄於完整版。
+
+| Vanilla | Claw | Wiggle | Zigzag |
+| :---: | :---: | :---: | :---: |
+| [OTF（186 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（170 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（234 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（219 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（338 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（316 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.ttf) |
 
 ## 已知限制
 
