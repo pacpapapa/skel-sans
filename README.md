@@ -26,9 +26,9 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 
 ## Download
 
-> **Current release: [Version 1.001](https://github.com/pacpapapa/skel-sans/releases/latest)** — Restores OpenType layout features and CJK font data omitted from Version 1.000. Glyph shapes are unchanged. See [FONTLOG.txt](FONTLOG.txt) for the complete change history.
+> **Current release: [Version 1.001](https://github.com/pacpapapa/skel-sans/releases/latest)** — Restores OpenType layout features and CJK font data omitted from Version 1.000. Glyph shapes are unchanged. Compact builds were added to this release on 15 December 2026. See [FONTLOG.txt](FONTLOG.txt) for the complete change history.
 
-Font binaries are distributed as assets on the [Releases page](https://github.com/pacpapapa/skel-sans/releases). The complete OTF and TTF set is approximately 17.5 GB, so it is not tracked in Git. GitHub's automatically generated Source code archives contain the repository files only. The links below always point to the latest release.
+Font binaries are distributed as assets on the [Releases page](https://github.com/pacpapapa/skel-sans/releases). The complete OTF and TTF set is approximately 19.6 GB, so it is not tracked in Git. GitHub's automatically generated Source code archives contain the repository files only. The links below always point to the latest release.
 
 OTF and TTF builds of the same profile share the same system font names. Install only one format at a time to avoid duplicate-font conflicts. If you are unsure which format to choose, start with OTF, especially when working in Adobe applications.
 
@@ -41,6 +41,22 @@ The Full version includes all three variation axes: weight, width, and slant.
 | Vanilla | Claw | Wiggle | Zigzag |
 | :---: | :---: | :---: | :---: |
 | [OTF（489 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanilla-VariableFont_wght-wdth-slnt.otf)<br>[TTF（446 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanilla-VariableFont_wght-wdth-slnt.ttf) | [OTF（850 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClaw-VariableFont_wght-wdth-slnt.otf)<br>[TTF（851 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClaw-VariableFont_wght-wdth-slnt.ttf) | [OTF（610 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggle-VariableFont_wght-wdth-slnt.otf)<br>[TTF（568 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggle-VariableFont_wght-wdth-slnt.ttf) | [OTF（872 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzag-VariableFont_wght-wdth-slnt.otf)<br>[TTF（817 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzag-VariableFont_wght-wdth-slnt.ttf) |
+
+### Compact Version
+
+The Compact version keeps all three variation axes and the full OpenType layout but covers a smaller character set, at about 40% of the Full version's file size. The `fontFamily` name ends in `Compact` (for example, `Skel Sans Vanilla Compact`), so it can be installed alongside the Full version without conflicts.
+
+It covers 14,889 characters:
+
+- 9,267 CJK ideographs: the union of [jf7000](https://justfont.com/jf7000) and JIS X 0208 Levels 1 and 2
+- 2,780 Hangul syllables from [Adobe-KR-9](https://github.com/adobe-type-tools/Adobe-KR) Supplement 0, plus the Hangul compatibility and halfwidth letters
+- Every other non-ideographic, non-Hangul character in the Full version, including kana, Bopomofo, Latin, punctuation, and symbols
+
+Like the Full version, it uses Japanese glyph forms by default. Language-specific forms (`locl`) remain available for every included character. Rarer ideographs outside the set above and old Hangul jamo composition (`ljmo`, `tjmo`) are available only in the Full version.
+
+| Vanilla | Claw | Wiggle | Zigzag |
+| :---: | :---: | :---: | :---: |
+| [OTF（186 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（170 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（234 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（219 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（338 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（316 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.ttf) |
 
 ### Lite Versions
 
@@ -67,13 +83,14 @@ The `fontFamily` suffix indicates which axes remain variable: `W` = weight (`wgh
 
 - **TTF behavior in Adobe applications:** TTF builds may render more slowly in Adobe Creative Cloud applications. Some glyphs can also shift vertically by up to approximately 0.002 em at certain variation settings. This application-specific displacement is subtle and does not occur in the OTF builds.
 
-- **Large file sizes:** Skel Sans retains the full 65,535-glyph set of Noto Sans CJK while using roughly 3.5-6.1 times as many outline points per glyph. Variable-font data multiplies that cost across masters. Choose a Lite version when you do not need all three axes.
+- **Large file sizes:** Skel Sans retains the full 65,535-glyph set of Noto Sans CJK while using roughly 3.5-6.1 times as many outline points per glyph. Variable-font data multiplies that cost across masters. Choose a Lite version when you do not need all three axes, or the Compact version when you do not need the full character set.
 
 ## Acknowledgements
 
 Skel Sans was made possible by the following open-source typefaces, libraries, and tools:
 
 - [Noto Sans CJK](https://github.com/notofonts/noto-cjk), the source typeface and glyph set
+- [jf7000](https://justfont.com/jf7000) by justfont and [Adobe-KR](https://github.com/adobe-type-tools/Adobe-KR) by Adobe, character sets that define the Compact version
 - [flo-mat](https://github.com/FlorisSteenkamp/mat), the medial-axis transform implementation behind the skeleton extraction
 - [Paper.js](https://github.com/paperjs/paper.js), used for vector-geometry processing
 - [opentype.js](https://github.com/opentypejs/opentype.js), used for reading and parsing OpenType font data

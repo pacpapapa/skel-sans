@@ -22,6 +22,19 @@ Repository: https://github.com/pacpapapa/skel-sans
 Changes
 -------
 
+Version 1.001 Compact - 15th December 2026
+
+- Added Compact builds of the four Full versions in OTF and TTF, subset
+  from Version 1.001. Glyph shapes, metrics, variation axes, and the
+  version number are unchanged; family names end in "Compact".
+- Compact covers 14,889 characters: 9,267 CJK ideographs (jf7000 and
+  JIS X 0208 Levels 1 and 2), the 2,780 Hangul syllables of Adobe-KR-9
+  Supplement 0, Hangul compatibility and halfwidth letters, and every
+  other non-ideographic, non-Hangul character of the Full version.
+- All OpenType features are kept for the included characters, except old
+  Hangul jamo composition (ljmo, tjmo).
+
+
 Version 1.001 - 19th October 2026
 
 - Glyph shapes are unchanged from Version 1.000. This release corrects font

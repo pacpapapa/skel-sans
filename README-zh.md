@@ -26,9 +26,9 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 
 ## 下載
 
-> **目前版本：[Version 1.001](https://github.com/pacpapapa/skel-sans/releases/latest)** — 恢復 Version 1.000 遺漏的 OpenType 排版功能與 CJK 字體資料；字形輪廓未變更。完整變更請參閱 [FONTLOG.txt](FONTLOG.txt)。
+> **目前版本：[Version 1.001](https://github.com/pacpapapa/skel-sans/releases/latest)** — 恢復 Version 1.000 遺漏的 OpenType 排版功能與 CJK 字體資料；字形輪廓未變更。2026 年 12 月 15 日起，此版本另提供精簡版。完整變更請參閱 [FONTLOG.txt](FONTLOG.txt)。
 
-字體檔以 [Releases 頁面](https://github.com/pacpapapa/skel-sans/releases)的 assets 形式發佈。完整的 OTF 與 TTF 檔案合計約 17.5 GB，因此不直接納入 Git 版本庫。GitHub 自動產生的 Source code 壓縮檔僅包含版本庫內容。下方連結會固定指向最新版本。
+字體檔以 [Releases 頁面](https://github.com/pacpapapa/skel-sans/releases)的 assets 形式發佈。完整的 OTF 與 TTF 檔案合計約 19.6 GB，因此不直接納入 Git 版本庫。GitHub 自動產生的 Source code 壓縮檔僅包含版本庫內容。下方連結會固定指向最新版本。
 
 同一風格的 OTF 與 TTF 使用相同的系統字體名稱。為避免重複字體衝突，請勿同時安裝兩種格式。若不確定該選擇哪一種，建議優先使用 OTF，尤其是在 Adobe 軟體中使用時。
 
@@ -41,6 +41,22 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 | Vanilla | Claw | Wiggle | Zigzag |
 | :---: | :---: | :---: | :---: |
 | [OTF（489 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanilla-VariableFont_wght-wdth-slnt.otf)<br>[TTF（446 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanilla-VariableFont_wght-wdth-slnt.ttf) | [OTF（850 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClaw-VariableFont_wght-wdth-slnt.otf)<br>[TTF（851 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClaw-VariableFont_wght-wdth-slnt.ttf) | [OTF（610 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggle-VariableFont_wght-wdth-slnt.otf)<br>[TTF（568 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggle-VariableFont_wght-wdth-slnt.ttf) | [OTF（872 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzag-VariableFont_wght-wdth-slnt.otf)<br>[TTF（817 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzag-VariableFont_wght-wdth-slnt.ttf) |
+
+### 精簡版
+
+精簡版保留三個可變軸與完整的 OpenType 排版功能，但收字範圍較小，檔案約為完整版的 40%。`fontFamily` 名稱以 `Compact` 結尾（如 `Skel Sans Vanilla Compact`），可與完整版同時安裝而不會衝突。
+
+收錄 14,889 個字元：
+
+- 9,267 個 CJK 表意文字：[jf7000](https://justfont.com/jf7000) 與 JIS X 0208 第一、第二水準漢字的聯集
+- [Adobe-KR-9](https://github.com/adobe-type-tools/Adobe-KR) Supplement 0 的 2,780 個諺文音節，以及相容與半形諺文字母
+- 完整版中其餘所有非表意文字、非諺文的字元，包括假名、注音、拉丁字母、標點與符號
+
+與完整版相同，精簡版預設採用日文字形；收錄範圍內的字元仍可透過語言別字形（`locl`）切換。上述範圍以外的罕用表意文字，以及古韓文字母組字（`ljmo`、`tjmo`），僅收錄於完整版。
+
+| Vanilla | Claw | Wiggle | Zigzag |
+| :---: | :---: | :---: | :---: |
+| [OTF（186 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（170 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansVanillaCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（322 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansClawCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（234 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（219 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansWiggleCompact-VariableFont_wght-wdth-slnt.ttf) | [OTF（338 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.otf)<br>[TTF（316 MB）](https://github.com/pacpapapa/skel-sans/releases/latest/download/SkelSansZigzagCompact-VariableFont_wght-wdth-slnt.ttf) |
 
 ### 輕量版
 
@@ -65,13 +81,14 @@ Designed and developed by [Yuhao Chang](https://yuh4o.tw/).
 
 - **TTF 在 Adobe 軟體中的表現：** TTF 版本在 Adobe Creative Cloud 軟體中的渲染速度可能較慢；部分字形在特定可變參數下也可能產生最多約 0.002 em 的垂直位移。這項應用程式特有的細微位移不會出現在 OTF 版本中。
 
-- **檔案容量較大：** Skel Sans 保留 Noto Sans CJK 完整的 65,535 字字集，同時每個字符的輪廓點數平均約為來源字體的 3.5-6.1 倍；可變字體還需儲存多個母版的差異資料。若不需要全部三個可變軸，可選用輕量版以節省空間。
+- **檔案容量較大：** Skel Sans 保留 Noto Sans CJK 完整的 65,535 字字集，同時每個字符的輪廓點數平均約為來源字體的 3.5-6.1 倍；可變字體還需儲存多個母版的差異資料。若不需要全部三個可變軸，可選用輕量版；若不需要完整字集，可選用精簡版。
 
 ## 致謝
 
 Skel Sans 的完成仰賴以下開源字體、函式庫與工具：
 
 - [Noto Sans CJK](https://github.com/notofonts/noto-cjk)：提供來源字形與字元集
+- justfont 的 [jf7000](https://justfont.com/jf7000) 與 Adobe 的 [Adobe-KR](https://github.com/adobe-type-tools/Adobe-KR)：定義精簡版收字範圍的字集
 - [flo-mat](https://github.com/FlorisSteenkamp/mat)：骨架擷取所使用的中軸轉換實作
 - [Paper.js](https://github.com/paperjs/paper.js)：用於向量幾何處理
 - [opentype.js](https://github.com/opentypejs/opentype.js)：用於讀取與解析 OpenType 字體資料
